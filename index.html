@@ -3,150 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jade X HightXClient - Link in Bio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
+    <title>ThanaSHOP - ร้านค้าออนไลน์พรีเมียม</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Kanit', sans-serif;
-        }
-
         body {
-            background: radial-gradient(circle at center, #1a1a2e 0%, #020205 100%);
-            color: white;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
-            overflow-x: hidden;
+            font-family: 'Prompt', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
         }
-
-        /* เอฟเฟกต์พื้นหลังลายจุด (Particles) */
-        .background-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
-            background-size: 50px 50px;
-            z-index: -1;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 400px;
-            text-align: center;
-        }
-
-        /* รูปโปรไฟล์ */
-        .profile-img {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            border: 3px solid rgba(255, 255, 255, 0.8);
-            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
-            margin-bottom: 20px;
-            object-fit: cover;
-        }
-
-        /* หัวข้อไล่เฉดสี */
-        .title {
-            font-size: 24px;
-            font-weight: 500;
-            background: linear-gradient(90deg, #00d2ff 0%, #928dab 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 5px;
-        }
-
-        .subtitle {
-            font-size: 14px;
-            color: #888;
-            margin-bottom: 30px;
-        }
-
-        /* ปุ่มลิงก์สไตล์ Glassmorphism */
-        .link-card {
-            display: flex;
-            align-items: center;
-            background: rgba(255, 255, 255, 0.05);
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 15px 20px;
-            border-radius: 12px;
-            margin-bottom: 15px;
-            text-decoration: none;
-            color: white;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(5px);
-        }
-
-        .link-card:hover {
-            background: rgba(255, 255, 255, 0.1);
-            transform: translateY(-3px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .link-card i:first-child {
-            font-size: 20px;
-            width: 30px;
-        }
-
-        .link-card span {
-            flex-grow: 1;
-            text-align: left;
-            margin-left: 10px;
-            font-weight: 300;
-        }
-
-        .external-icon {
-            font-size: 12px;
-            color: #666;
-        }
-
-        .footer {
-            margin-top: 40px;
-            font-size: 12px;
-            color: #444;
-            letter-spacing: 1px;
         }
     </style>
 </head>
-<body>
+<body class="min-h-screen flex flex-col justify-between">
+    <!-- Header -->
+    <header class="glass sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-pink-500 flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-store text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-pink-400 bg-clip-text text-transparent">ThanaSHOP</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                <a href="#" class="hover:text-indigo-400 transition">หน้าแรก</a>
+                <a href="#products" class="hover:text-indigo-400 transition">สินค้าทั้งหมด</a>
+                <a href="#contact" class="hover:text-indigo-400 transition">ติดต่อเรา</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center text-blue-400 hover:scale-110 transition shadow" title="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.tiktok.com/@thana.mdz7?_r=1&_t=ZS-98LlyArB2zC" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center text-pink-400 hover:scale-110 transition shadow" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </header>
 
-    <div class="background-overlay"></div>
+    <!-- Hero Section -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+        <div class="glass rounded-3xl p-8 sm:p-12 mb-16 relative overflow-hidden shadow-2xl">
+            <div class="absolute -right-10 -bottom-10 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-10 -top-10 w-96 h-96 bg-pink-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="max-w-2xl relative z-10">
+                <span class="inline-block px-4 py-1.5 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-6">
+                    ✨ ยินดีต้อนรับสู่ ThanaSHOP
+                </span>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6">
+                    แหล่งรวมสินค้าคุณภาพ <br>
+                    <span class="bg-gradient-to-r from-indigo-400 to-pink-400 bg-clip-text text-transparent">ราคาคุ้มค่า บริการประทับใจ</span>
+                </h1>
+                <p class="text-slate-400 text-base sm:text-lg mb-8 leading-relaxed">
+                    เลือกชมสินค้าหลากหลายรายการ พร้อมอัปเดตโปรโมชันและติดต่อเราได้ง่ายๆ ผ่านช่องทางโซเชียลมีเดียด้านล่างนี้
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="flex items-center space-x-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-medium transition shadow-lg">
+                        <i class="fa-brands fa-facebook"></i>
+                        <span>ติดตาม Facebook</span>
+                    </a>
+                    <a href="https://www.tiktok.com/@thana.mdz7?_r=1&_t=ZS-98LlyArB2zC" target="_blank" class="flex items-center space-x-2 px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-medium transition shadow-lg">
+                        <i class="fa-brands fa-tiktok"></i>
+                        <span>ติดตาม TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </div>
 
-    <div class="container">
-        <img src="https://via.placeholder.com/150" alt="Profile" class="profile-img">
-        
-        <h1 class="title">! [+] Jade X HightXClient</h1>
-        <p class="subtitle">by Jade</p>
+        <!-- Products Section -->
+        <div id="products" class="mb-16">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl sm:text-3xl font-bold">สินค้าแนะนำ</h2>
+                <span class="text-sm text-slate-400">อัปเดตล่าสุด 2026</span>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Product 1 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl hover:-translate-y-1 transition duration-300">
+                    <div class="h-48 bg-slate-800 flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-box-open text-6xl text-slate-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">สินค้าตัวอย่าง 1</h3>
+                        <p class="text-slate-400 text-sm mb-4">รายละเอียดสินค้าชิ้นนี้ แสดงผลได้อย่างสวยงามบนทุกอุปกรณ์</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-indigo-400">฿390</span>
+                            <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-xs font-medium transition">สั่งซื้อผ่าน FB</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl hover:-translate-y-1 transition duration-300">
+                    <div class="h-48 bg-slate-800 flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-gift text-6xl text-slate-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">สินค้าตัวอย่าง 2</h3>
+                        <p class="text-slate-400 text-sm mb-4">รายละเอียดสินค้าชิ้นนี้ แสดงผลได้อย่างสวยงามบนทุกอุปกรณ์</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-indigo-400">฿590</span>
+                            <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-xs font-medium transition">สั่งซื้อผ่าน FB</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl hover:-translate-y-1 transition duration-300">
+                    <div class="h-48 bg-slate-800 flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-star text-6xl text-slate-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">สินค้าตัวอย่าง 3</h3>
+                        <p class="text-slate-400 text-sm mb-4">รายละเอียดสินค้าชิ้นนี้ แสดงผลได้อย่างสวยงามบนทุกอุปกรณ์</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-indigo-400">฿890</span>
+                            <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-xs font-medium transition">สั่งซื้อผ่าน FB</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
 
-        <a href="https://your-website.com" target="_blank" class="link-card">
-            <i class="fas fa-shopping-cart"></i>
-            <span>ซื้อโปร ผ่านเว็บไซต์</span>
-            <i class="fas fa-external-link-alt external-icon"></i>
-        </a>
-
-        <a href="https://discord.gg/PVmVEd33K" target="_blank" class="link-card">
-            <i class="fab fa-discord" style="color: #7289da;"></i>
-            <span>ซื้อโปร ผ่าน Discord</span>
-            <i class="fas fa-external-link-alt external-icon"></i>
-        </a>
-
-        <a href="https://tipme.in.th/yourlink" target="_blank" class="link-card">
-            <i class="far fa-gem" style="color: #00d2ff;"></i>
-            <span>โดเนทขึ้นจอ ขั้นต่ำ 10 บาท</span>
-            <i class="fas fa-external-link-alt external-icon"></i>
-        </a>
-
-        <div class="footer">HightXClient</div>
-    </div>
-
+    <!-- Footer -->
+    <footer id="contact" class="glass border-t border-slate-800 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <span class="text-xl font-bold bg-gradient-to-r from-indigo-400 to-pink-400 bg-clip-text text-transparent">ThanaSHOP</span>
+                <p class="text-slate-400 text-sm mt-2">© 2026 ThanaSHOP. สงวนลิขสิทธิ์ทั้งหมด</p>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="https://www.facebook.com/share/1DGG9137tn/?mibextid=wwXIfr" target="_blank" class="w-12 h-12 rounded-full glass flex items-center justify-center text-blue-400 hover:scale-110 transition shadow-lg text-lg">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.tiktok.com/@thana.mdz7?_r=1&_t=ZS-98LlyArB2zC" target="_blank" class="w-12 h-12 rounded-full glass flex items-center justify-center text-pink-400 hover:scale-110 transition shadow-lg text-lg">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
